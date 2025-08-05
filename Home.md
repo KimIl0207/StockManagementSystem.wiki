@@ -7,6 +7,7 @@
 # 진행상황
 
 [0주차](https://github.com/KimIl0207/StockManagementSystem/wiki/0%EC%A3%BC%EC%B0%A8)
+
 [1주차](https://github.com/KimIl0207/StockManagementSystem/wiki/1%EC%A3%BC%EC%B0%A8)
 
 ---
