@@ -52,3 +52,8 @@
 * 재고에서 템플릿의 양만큼 가감을 할 수 있습니다.
 * 재고를 변동 사항을 날짜별로 저장할 수 있습니다.
 * 재고 상황을 엑셀로 다운받을 수 있습니다. 
+
+---
+
+# 기능리스트
+<img width="1447" height="698" alt="image" src="https://github.com/user-attachments/assets/34b6ba74-3420-4175-92b4-baf49d9f794e" />
